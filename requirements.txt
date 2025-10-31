@@ -1,0 +1,5 @@
+# Versões fixas para wheel cache no Streamlit Cloud (build mais rápido)
+streamlit==1.38.0
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.4.2
